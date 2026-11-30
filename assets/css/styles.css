@@ -286,6 +286,16 @@ ul { margin: 0; padding: 0; list-style: none; }
 .shot-card figcaption small { display: block; margin-top: 3px; color: var(--muted); font-size: 12.5px; line-height: 1.5; }
 .role-panel .shot-card { border-radius: 14px; }
 
+/* Mobile app mockups */
+.app-section .split-visual { min-height: 0; padding: 0; border: 0; background: transparent; box-shadow: none; }
+.app-shot-row { display: flex; align-items: flex-start; justify-content: center; gap: 24px; flex-wrap: wrap; width: 100%; }
+.app-shot { width: min(100%, 240px); margin: 0; }
+.app-shot .shot-zoom { overflow: hidden; border-radius: 26px; background: var(--ink); box-shadow: 0 18px 42px rgba(20, 33, 61, .22); }
+.app-shot img { display: block; width: 100%; height: auto; }
+.app-shot figcaption { margin-top: 14px; text-align: center; }
+.app-shot figcaption strong { display: block; color: var(--ink); font-size: 13.5px; }
+.app-shot figcaption small { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+
 /* Screenshot-only lightbox */
 .shot-zoom { display: block; width: 100%; cursor: zoom-in; }
 .shot-zoom img { cursor: zoom-in; }

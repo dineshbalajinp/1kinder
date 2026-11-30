@@ -42,6 +42,7 @@ assets/
   Admin_dashboard.png, Admin_student.png, Admin_fee.png
   teacher_myclassoom.png, teacher_chat.png
   parent_dashboard.png, parent_fee.png, parent_calander.png
+  parent_app_dashboard.png   parent mobile app mockup
 sitemap.xml
 robots.txt
 ```
@@ -52,7 +53,7 @@ robots.txt
 2. **Login URL** — the "Log in" button in every page header currently points to `demo.html` because no app URL was provided.
 3. **Domain** — the site is published at `https://dineshbalajinp.github.io/1kinder/` via GitHub Pages, and `sitemap.xml` / `robots.txt` use that address. When a real marketing domain is available, replace these URLs (and add a `CNAME` file for GitHub Pages).
 4. **Legal pages** — `privacy.html` and `terms.html` are clearly marked draft templates. Replace with legally reviewed text before launch.
-5. **Product screenshots** — web portal screenshots are now used on the home page and the three role pages. They open in a clickable lightbox (arrow keys and Escape supported); logos are not lightboxed. Mobile app screenshots can be added when available by wrapping the new `<img>` in an `<a class="shot-zoom" href="..." data-lightbox>`.
+5. **Product screenshots** — web portal screenshots are on the home page and three role pages, and a real parent mobile app mockup is in the "Designed for the parent app" section of `for-parents.html`. They open in a clickable lightbox (arrow keys and Escape supported); logos are not lightboxed. Add more app mockups by copying the image into `assets/` and adding another `<figure class="app-shot">` inside `.app-shot-row`, with the `<img>` wrapped in `<a class="shot-zoom" href="..." data-lightbox>`.
 6. **Pricing** — no prices are published; the pricing page says "Contact for pricing" by design.
 
 ## Live site
